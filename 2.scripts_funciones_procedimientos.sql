@@ -1,4 +1,3 @@
-SET NAMES utf8mb4;
 USE gymrank;
 
 DELIMITER //
@@ -46,7 +45,7 @@ BEGIN
     RETURN TIMESTAMPDIFF(YEAR, p_fechaNacimiento, p_fechaReferencia);
 END//
 -- Prueba --
-SELECT fn_edad('2011-12-14', '2026-12-14')//
+--SELECT fn_edad('2011-12-14', '2026-12-14')//
 
 DROP FUNCTION IF EXISTS fn_puntos_cliente//
 CREATE FUNCTION fn_puntos_cliente(p_idCliente INT) RETURNS DECIMAL(12,2)
@@ -81,7 +80,7 @@ BEGIN
            END;
 END//
 -- Prueba --
-SELECT fn_nivel_progreso(2999.99), fn_nivel_progreso(3000), fn_nivel_progreso(50000)//
+--SELECT fn_nivel_progreso(2999.99), fn_nivel_progreso(3000), fn_nivel_progreso(50000)//
 
 
 -- PROCEDIMIENTOS DE ALTA (RG-1 a RG-5)

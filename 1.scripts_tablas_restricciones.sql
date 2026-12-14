@@ -1,7 +1,3 @@
-SET NAMES utf8mb4;
-
-DROP DATABASE IF EXISTS gymrank;
-CREATE DATABASE gymrank CHARACTER SET utf8mb4;
 USE gymrank;
 
 -- Usuarios · MC: clase abstracta Usuario (RI-1)

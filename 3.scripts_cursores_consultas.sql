@@ -1,4 +1,3 @@
-SET NAMES utf8mb4;
 USE gymrank;
 
 -- VISTAS
@@ -34,12 +33,12 @@ SELECT p.idClasificacion, p.idCliente, v.nombre, v.puntosTotales,
   FROM Participaciones p JOIN vwClientes v ON v.idCliente = p.idCliente;
 
 SET @email_cliente  = 'ana.perez@correo.es';
-SET @grupo          = NULL;                 -- PECHO, BRAZO, PIERNA, ESPALDA o NULL (todos)
-SET @texto_busqueda = 'press';              -- fragmento del nombre del ejercicio
+SET @grupo          = NULL;                 
+SET @texto_busqueda = 'press';              
 SET @fecha_ini      = '2026-11-01';
 SET @fecha_fin      = '2026-11-30';
 SET @min_puntos     = 5000;
-SET @fecha_ref      = '2026-12-01';         -- fecha de referencia para medir la inactividad
+SET @fecha_ref      = '2026-12-01';         
 SET @clasificacion  = 'Ranking General';
 SET @ejercicio      = 'Press banca';
 SET @fecha_entreno  = '2026-09-28';
@@ -258,7 +257,7 @@ BEGIN
     DROP TEMPORARY TABLE tmp_informe;
 END//
 -- Prueba --
-CALL sp_cursor_informe_progreso('ana.perez@correo.es')//
+--CALL sp_cursor_informe_progreso('ana.perez@correo.es')//
 
 DROP PROCEDURE IF EXISTS sp_cursor_ranking//
 CREATE PROCEDURE sp_cursor_ranking(IN p_clasificacion VARCHAR(80))
@@ -296,6 +295,6 @@ BEGIN
     DROP TEMPORARY TABLE tmp_ranking;
 END//
 -- Prueba --
-CALL sp_cursor_ranking('Ranking General')//
+--CALL sp_cursor_ranking('Ranking General')//
 
 DELIMITER ;

@@ -1,6 +1,6 @@
 # GymRank
 
-## Miembros del grupo LX-XXX-X (sustituir)
+## Miembros del grupo 3 L1-FM-AM
 
 1. Martín Gómez, Alejandro
 2. Rodríguez Galán, Sergio

@@ -806,7 +806,6 @@ El entrenamiento ya tiene una serie de 18:00 a 18:10.
 
 ![Modelo conceptual de GymRank](modelo_conceptual.png)
 
-
 ### 5.2. Escenarios de prueba
 
 Cada escenario se describe con un texto y un diagrama de objetos UML. Los objetos en verde son válidos y los de color rojo violan la restricción indicada. Todos los escenarios suponen que la fecha actual es el 14/12/2026.
